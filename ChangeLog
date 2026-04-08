@@ -1,0 +1,48 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.04 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.03 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .hgignore: New file.
+
+2008-02-11  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.02 released.
+
+2007-11-30  Michael Sperber  <mike@xemacs.org>
+
+	* xetla-browse.el (jde-tree-widget): tree-widget.el has been
+	renamed to jde-tree-widget.el.
+
+2005-12-29  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.01 released.
+
+2005-12-24  Steve Youngs  <steve@sxemacs.org>
+
+	* steve@eicq.org--2005/xetla--main--1.1--version-0 is released.
+	See ./ChangeLog.d/ChangeLog-1.1 for details.
+
+	* ChangeLog.d/*: New files.
+
+	* package-info.in (description): Mention (S)XEmacs in the
+	description. 
+	(provides): Remove smerge, it isn't part of XEtla anymore.
+
+	* Makefile (AUTHOR_VERSION): Bump to
+	steve@eicq.org--2005/xetla--main--1.1--version-0 
+	(ELCS): Remove smerge.el, it isn't part of XEtla anymore.
+
+2005-04-04  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.00 released.
+
+2005-04-04  Steve Youngs  <steve@sxemacs.org>
+
+	* New package
+
